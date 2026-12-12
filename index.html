@@ -1,0 +1,824 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEMOONECAFÉ | Specialty Coffee</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        NEMOONE<span>CAFÉ.</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">خانه</a>
+        <a href="#menu">منوی ما</a>
+        <a href="#about">درباره ما</a>
+        <a href="#contact">ارتباط</a>
+    </nav>
+
+    <button class="cart-button" id="openCart">
+        <span>سفارش من</span>
+        <span class="cart-icon">♧</span>
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+    <button class="mobile-menu" id="mobileMenu" aria-label="باز کردن منو">
+        ☰
+    </button>
+
+</header>
+
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="eyebrow">
+            <span class="dot"></span>
+            SPECIALTY COFFEE EXPERIENCE
+        </span>
+
+        <h1>
+            لحظه‌ها را
+            <br>
+            <span>با طعم قهوه</span>
+            <br>
+            زندگی کن.
+        </h1>
+
+        <p>
+            هر فنجان، داستانی از عطر، طعم و آرامش است.
+            به دنیای متفاوت NEMOONECAFÉ خوش آمدید.
+        </p>
+
+        <a href="#menu" class="primary-button">
+            مشاهده منو ↙
+        </a>
+
+        <div class="hero-stats">
+            <div>
+                <strong>100%</strong>
+                <span>دانه‌های منتخب</span>
+            </div>
+
+            <div>
+                <strong>FRESH</strong>
+                <span>تازگی در هر فنجان</span>
+            </div>
+
+            <div>
+                <strong>LOVE</strong>
+                <span>ساخته شده با عشق</span>
+            </div>
+        </div>
+
+    </div>
+
+   <div class="hero-image">
+
+    <div class="hero-image-frame">
+        <img
+            src="img/2a1c9070-c190-41d6-8dbc-44f558bec3e0.png"
+            alt="Specialty Coffee"
+        >
+
+        <span class="image-number">01 / 03</span>
+
+        <div class="image-caption">
+            <span>THE ART OF COFFEE</span>
+            <span>EST. NEMOONECAFÉ</span>
+        </div>
+    </div>
+
+
+
+</div>
+
+        <div class="floating-note">
+            ✳ Made with HOSSEIN ASHOURI ✳ 
+        </div>
+    </div>
+
+</section>
+
+
+<!-- MARQUEE -->
+<div class="marquee">
+    <div class="marquee-track">
+        COFFEE IS AN ART ✳ قهوه یک هنر است ✳
+        COFFEE IS AN ART ✳ قهوه یک هنر است ✳
+        COFFEE IS AN ART ✳ قهوه یک هنر است ✳
+        COFFEE IS AN ART ✳ قهوه یک هنر است ✳
+        COFFEE IS AN ART ✳ قهوه یک هنر است ✳
+        COFFEE IS AN ART ✳ قهوه یک هنر است ✳
+        COFFEE IS AN ART ✳ قهوه یک هنر است ✳
+        COFFEE IS AN ART ✳ قهوه یک هنر است ✳
+        COFFEE IS AN ART ✳ قهوه یک هنر است ✳
+        COFFEE IS AN ART ✳ قهوه یک هنر است ✳
+    </div>
+</div>
+
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="section-tag">OUR MENU / منوی ما</span>
+
+            <h2>
+                یک انتخاب
+                <span>خوش‌طعم.</span>
+            </h2>
+
+            <p>
+                نوشیدنی مورد علاقه‌ات را پیدا کن و سفارش بده.
+            </p>
+        </div>
+
+        <div class="menu-counter">
+            <strong id="productCount">9</strong>
+            <span>محصول متنوع</span>
+        </div>
+
+    </div>
+
+
+    <!-- SEARCH -->
+    <div class="menu-tools">
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="جستجوی نوشیدنی یا دسر..."
+                autocomplete="off"
+            >
+            <kbd>SEARCH</kbd>
+        </div>
+
+        <div class="sort-box">
+            <label for="sortSelect">مرتب‌سازی:</label>
+
+            <select id="sortSelect">
+                <option value="default">پیش‌فرض</option>
+                <option value="low">ارزان‌ترین</option>
+                <option value="high">گران‌ترین</option>
+                <option value="name">نام محصول</option>
+            </select>
+        </div>
+
+    </div>
+
+
+    <!-- FILTER BUTTONS -->
+    <div class="categories" id="categories">
+
+        <button class="category active" data-category="all">
+            همه محصولات <span>09</span>
+        </button>
+
+        <button class="category" data-category="hot">
+            قهوه گرم <span>04</span>
+        </button>
+
+        <button class="category" data-category="cold">
+            نوشیدنی سرد <span>02</span>
+        </button>
+
+        <button class="category" data-category="matcha">
+            ماچا <span>01</span>
+        </button>
+
+        <button class="category" data-category="dessert">
+            دسرها <span>02</span>
+        </button>
+
+    </div>
+
+
+    <!-- PRODUCTS -->
+    <div class="menu-grid" id="menuGrid">
+
+        <!-- PRODUCT 1 -->
+        <article class="menu-card"
+            data-id="1"
+            data-name="کاپوچینو"
+            data-en="Cappuccino"
+            data-category="hot"
+            data-price="145000">
+
+            <div class="product-image">
+                <img
+                    src="img/CAPPUCCINO.webp"
+                    alt="Cappuccino"
+                    loading="lazy"
+                >
+
+                <span class="product-number">01</span>
+                <span class="product-badge">BEST SELLER</span>
+            </div>
+
+            <div class="product-info">
+
+                <div class="product-title">
+                    <div>
+                        <h3>کاپوچینو</h3>
+                        <span>Cappuccino</span>
+                    </div>
+
+                    <strong>۱۴۵,۰۰۰</strong>
+                </div>
+
+                <p>
+                    اسپرسوی اصیل با شیر بخار داده شده
+                    و فوم لطیف و مخملی.
+                </p>
+
+                <div class="product-footer">
+                    <span>250 ML</span>
+
+                    <button class="add-button" data-add="1">
+                        افزودن +
+                    </button>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 2 -->
+        <article class="menu-card"
+            data-id="2"
+            data-name="اسپرسو"
+            data-en="Espresso"
+            data-category="hot"
+            data-price="95000">
+
+            <div class="product-image">
+                <img
+                    src="img/ESPRESSO.webp"
+                    alt="Espresso"
+                    loading="lazy"
+                >
+
+                <span class="product-number">02</span>
+            </div>
+
+            <div class="product-info">
+
+                <div class="product-title">
+                    <div>
+                        <h3>اسپرسو</h3>
+                        <span>Espresso</span>
+                    </div>
+
+                    <strong>۹۵,۰۰۰</strong>
+                </div>
+
+                <p>
+                    قهوه غلیظ با عطر عمیق و طعمی ماندگار.
+                </p>
+
+                <div class="product-footer">
+                    <span>30 ML</span>
+
+                    <button class="add-button" data-add="2">
+                        افزودن +
+                    </button>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 3 -->
+        <article class="menu-card"
+            data-id="3"
+            data-name="لاته"
+            data-en="Latte"
+            data-category="hot"
+            data-price="155000">
+
+            <div class="product-image">
+                <img
+                    src="img/LATTE.webp"
+                    alt="Latte"
+                    loading="lazy"
+                >
+
+                <span class="product-number">03</span>
+            </div>
+
+            <div class="product-info">
+
+                <div class="product-title">
+                    <div>
+                        <h3>لاته</h3>
+                        <span>Caffè Latte</span>
+                    </div>
+
+                    <strong>۱۵۵,۰۰۰</strong>
+                </div>
+
+                <p>
+                    اسپرسوی خوش‌عطر در کنار شیر گرم و لطیف.
+                </p>
+
+                <div class="product-footer">
+                    <span>300 ML</span>
+
+                    <button class="add-button" data-add="3">
+                        افزودن +
+                    </button>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 4 -->
+        <article class="menu-card"
+            data-id="4"
+            data-name="موکا"
+            data-en="Mocha"
+            data-category="hot"
+            data-price="175000">
+
+            <div class="product-image">
+                <img
+                    src="img/MOCHA.webp"
+                    alt="Mocha"
+                    loading="lazy"
+                >
+
+                <span class="product-number">04</span>
+            </div>
+
+            <div class="product-info">
+
+                <div class="product-title">
+                    <div>
+                        <h3>موکا</h3>
+                        <span>Caffè Mocha</span>
+                    </div>
+
+                    <strong>۱۷۵,۰۰۰</strong>
+                </div>
+
+                <p>
+                    ترکیب جذاب اسپرسو، شکلات و شیر گرم.
+                </p>
+
+                <div class="product-footer">
+                    <span>300 ML</span>
+
+                    <button class="add-button" data-add="4">
+                        افزودن +
+                    </button>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 5 -->
+        <article class="menu-card"
+            data-id="5"
+            data-name="آیس لاته"
+            data-en="Iced Latte"
+            data-category="cold"
+            data-price="165000">
+
+            <div class="product-image">
+                <img
+                    src="img/ICED-LATTE.webp"
+                    alt="Iced Latte"
+                    loading="lazy"
+                >
+
+                <span class="product-number">05</span>
+            </div>
+
+            <div class="product-info">
+
+                <div class="product-title">
+                    <div>
+                        <h3>آیس لاته</h3>
+                        <span>Iced Latte</span>
+                    </div>
+
+                    <strong>۱۶۵,۰۰۰</strong>
+                </div>
+
+                <p>
+                    اسپرسو و شیر خنک برای روزهای گرم.
+                </p>
+
+                <div class="product-footer">
+                    <span>350 ML</span>
+
+                    <button class="add-button" data-add="5">
+                        افزودن +
+                    </button>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 6 -->
+        <article class="menu-card"
+            data-id="6"
+            data-name="آیس آمریکانو"
+            data-en="Iced Americano"
+            data-category="cold"
+            data-price="135000">
+
+            <div class="product-image">
+                <img
+                    src="img/ICED-AMERICANO.webp"
+                    alt="Iced Americano"
+                    loading="lazy"
+                >
+
+                <span class="product-number">06</span>
+            </div>
+
+            <div class="product-info">
+
+                <div class="product-title">
+                    <div>
+                        <h3>آیس آمریکانو</h3>
+                        <span>Iced Americano</span>
+                    </div>
+
+                    <strong>۱۳۵,۰۰۰</strong>
+                </div>
+
+                <p>
+                    اسپرسوی خالص با آب سرد و یخ.
+                </p>
+
+                <div class="product-footer">
+                    <span>350 ML</span>
+
+                    <button class="add-button" data-add="6">
+                        افزودن +
+                    </button>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 7 -->
+        <article class="menu-card"
+            data-id="7"
+            data-name="ماچا لاته"
+            data-en="Matcha Latte"
+            data-category="matcha"
+            data-price="185000">
+
+            <div class="product-image">
+                <img
+                    src="img/ماچا-لاته-سرد.webp"
+                    alt="Matcha Latte"
+                    loading="lazy"
+                >
+
+                <span class="product-number">07</span>
+                <span class="product-badge">SPECIAL</span>
+            </div>
+
+            <div class="product-info">
+
+                <div class="product-title">
+                    <div>
+                        <h3>ماچا لاته</h3>
+                        <span>Matcha Latte</span>
+                    </div>
+
+                    <strong>۱۸۵,۰۰۰</strong>
+                </div>
+
+                <p>
+                    ماچای اصیل با شیر لطیف و طعمی متفاوت.
+                </p>
+
+                <div class="product-footer">
+                    <span>300 ML</span>
+
+                    <button class="add-button" data-add="7">
+                        افزودن +
+                    </button>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 8 -->
+        <article class="menu-card"
+            data-id="8"
+            data-name="چیزکیک"
+            data-en="Cheesecake"
+            data-category="dessert"
+            data-price="195000">
+
+            <div class="product-image">
+                <img
+                    src="img/SAN-SEBASTIAN.webp"
+                    alt="Cheesecake"
+                    loading="lazy"
+                >
+
+                <span class="product-number">08</span>
+            </div>
+
+            <div class="product-info">
+
+                <div class="product-title">
+                    <div>
+                        <h3>چیزکیک</h3>
+                        <span>Cheesecake</span>
+                    </div>
+
+                    <strong>۱۹۵,۰۰۰</strong>
+                </div>
+
+                <p>
+                    دسر لطیف با بافت خامه‌ای و طعمی خاص.
+                </p>
+
+                <div class="product-footer">
+                    <span>1 SLICE</span>
+
+                    <button class="add-button" data-add="8">
+                        افزودن +
+                    </button>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- PRODUCT 9 -->
+        <article class="menu-card"
+            data-id="9"
+            data-name="براونی شکلاتی"
+            data-en="Chocolate Brownie"
+            data-category="dessert"
+            data-price="165000">
+
+            <div class="product-image">
+                <img
+                    src="img/Chocolate-Brownie.webp"
+                    alt="Chocolate Brownie"
+                    loading="lazy"
+                >
+
+                <span class="product-number">09</span>
+            </div>
+
+            <div class="product-info">
+
+                <div class="product-title">
+                    <div>
+                        <h3>براونی شکلاتی</h3>
+                        <span>Chocolate Brownie</span>
+                    </div>
+
+                    <strong>۱۶۵,۰۰۰</strong>
+                </div>
+
+                <p>
+                    کیک شکلاتی نرم با طعمی غنی و دلچسب.
+                </p>
+
+                <div class="product-footer">
+                    <span>1 PIECE</span>
+
+                    <button class="add-button" data-add="9">
+                        افزودن +
+                    </button>
+                </div>
+
+            </div>
+        </article>
+
+    </div>
+
+
+    <div class="empty-search" id="emptySearch" hidden>
+        <span>⌕</span>
+        <h3>محصولی پیدا نشد!</h3>
+        <p>عبارت دیگری جستجو کن یا دسته‌بندی را تغییر بده.</p>
+        <button id="resetSearch">نمایش همه محصولات</button>
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+
+    <div class="about-image">
+        <img
+            src="img/2a1c9070-c190-41d6-8dbc-44f558bec3e0.png"
+            alt="Cafe atmosphere"
+            loading="lazy"
+        >
+    </div>
+
+    <div class="about-content">
+        <span class="section-tag">OUR STORY / داستان ما</span>
+
+        <h2>
+            بیشتر از یک
+            <span>فنجان قهوه.</span>
+        </h2>
+
+        <p>
+            ما باور داریم زیباترین لحظه‌های زندگی
+            در ساده‌ترین اتفاق‌ها پنهان شده‌اند.
+            عطر قهوه تازه، یک گفت‌وگوی صمیمی و
+            چند دقیقه آرامش.
+        </p>
+
+        <a href="#contact" class="primary-button">
+            بیشتر درباره ما ↗
+        </a>
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+
+    <span class="section-tag">COME SAY HELLO</span>
+
+    <h2>
+        قهوه‌ات منتظرته.
+        <br>
+        <span>منتظرت هستیم!</span>
+    </h2>
+
+    <p>
+        برای تجربه یک لحظه آرام و خوش‌طعم،
+        به NEMOONECAFÉ سر بزن.
+    </p>
+
+    <a href="mailto:hello@nemonecafe.com" class="contact-button">
+        ارتباط با ما ↗
+    </a>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <a href="#home" class="logo">
+        NEMOONE<span>CAFÉ.</span>
+    </a>
+
+    <p>Crafted with love & coffee.</p>
+
+    <a href="#home">بازگشت به بالا ↑</a>
+
+    <span>© 2026 NEMOONECAFÉ. ALL RIGHTS RESERVED.</span>
+
+</footer>
+
+
+<!-- CART OVERLAY -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+
+<!-- CART MODAL -->
+<section
+    class="cart-modal"
+    id="cartModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cartTitle"
+    aria-hidden="true"
+>
+
+    <div class="cart-header">
+
+        <div>
+            <span class="section-tag">YOUR SELECTION</span>
+            <h2 id="cartTitle">سبد سفارش من</h2>
+        </div>
+
+        <button class="close-cart" id="closeCart" aria-label="بستن">
+            ×
+        </button>
+
+    </div>
+
+
+    <div class="cart-items" id="cartItems">
+
+        <!-- Products are rendered with JavaScript -->
+
+    </div>
+
+
+    <div class="cart-empty" id="cartEmpty">
+
+        <span>☕</span>
+        <h3>سبد سفارش خالی است!</h3>
+        <p>هنوز چیزی برای خودت انتخاب نکردی.</p>
+
+        <button id="continueShopping">
+            بازگشت به منو
+        </button>
+
+    </div>
+
+
+    <div class="cart-footer" id="cartFooter">
+
+        <div class="total-row">
+            <span>مجموع سفارش</span>
+            <strong id="cartTotal">۰ تومان</strong>
+        </div>
+
+        <p class="demo-note">
+            این یک نسخه نمایشی است و پرداخت واقعی انجام نمی‌شود.
+        </p>
+
+        <button class="checkout-button" id="checkoutButton">
+            ثبت سفارش نمایشی
+            <span>↗</span>
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- TOAST -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+    <span>✓</span>
+    <p id="toastMessage">محصول به سبد اضافه شد.</p>
+</div>
+
+
+<!-- SUCCESS MODAL -->
+<div class="success-overlay" id="successOverlay">
+
+    <div class="success-modal">
+
+        <button class="success-close" id="successClose">×</button>
+
+        <div class="success-icon">✓</div>
+
+        <span class="section-tag">ORDER COMPLETED</span>
+
+        <h2>سفارش ثبت شد!</h2>
+
+        <p>
+            این فقط یک سفارش آزمایشی است.
+            از تجربه NEMOONECAFÉ لذت ببر!
+        </p>
+
+        <strong id="successTotal"></strong>
+
+        <button id="successDone">
+            عالیه، ممنون!
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
